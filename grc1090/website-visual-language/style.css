@@ -339,12 +339,12 @@ div.contact-container {
 }
 
 
-
+/*>>> icheck max width*/
 p.slogan {
     font-size: 55px;
     margin: 1em 0 2em 0;
     color: #023a3a;
-	max-width: 10em;
+    max-width: 10em;
 
     font-family: "cooper-black-std", serif;
     font-weight: 400;
@@ -354,7 +354,7 @@ p.slogan {
     line-height: 1.2em;
 }
 
-/*>>> intro under menu title area */
+/*>>> intro under menu title area/margin*/
 p.intro {
 
     list-style: none;
@@ -366,6 +366,50 @@ p.intro {
     font-weight: 400;
     line-height: 1.5em;
     margin: 0 0 2em 0;
+
+
+}
+/*article areas to try*/
+a.menu-button {
+	display: inline-block;
+	background-color: #023a3a;
+	color: #633222;
+	font-size: 1.2em;
+	font-weight: 600;
+	padding: 0.8em 1.2em;
+	border-radius: 0.4em;
+}
+
+a.menu-button:hover {
+	background-color: #E8e3d5;
+}
+
+a.menu-button:focus-visible {
+	outline-color: #ffffff;
+}
+
+article {
+	max-width: 46em;
+	margin: 0em auto;
+	text-align: left;
+}
+
+article h2 {
+	margin: 0em 0em 0.3em;
+}
+
+article h3 {
+	margin: 1.2em 0em 0.3em;
+}
+
+article p {
+	margin: 0em 0em 1.5em;
+	line-height: 1.5em;
+}
+
+article address {
+	margin: 0em 0em 1em;
+	line-height: 1.5em;
 }
 
 
@@ -374,6 +418,7 @@ p.intro {
 
 
 
+/*>>> footer area. color*/
 footer {
     position: absolute;
     bottom: 0;
@@ -388,16 +433,20 @@ footer {
 
 /*>>> description of loaction page contact area. */
 address {
-    margin-top: 16em;
+   
     color: rgb(8, 8, 8);
     font-family: proxima-nova, sans-serif;
     font-size: 1.2em;
     font-weight: 400;
     line-height: 1.5em;
-    margin-bottom: 0.25em;
     margin: 0 0 0.25em 0;
 }
 
+div.home-container address {
+	color: #ffffff;
+	line-height: 1.5em;
+	margin: 3em 0em 0em;
+}
 /*>>> index intro. */
 div.address address {
     list-style: none;
@@ -483,7 +532,95 @@ div.container {
 
 
 
+/* Code for cards */
 
+.cardphoto img {
+    display: block;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    margin-bottom: 2em;
+}
+
+.card {
+    background-color: #E8e3d5;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 16em;
+    min-width: 0;
+    max-width: 22em;
+    border-radius: 0.5em;
+    border: 0.0625em solid #633222;
+    box-shadow: 0 0.2em 0.5em rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    position: relative;
+    top: 0;
+    transition: top 0.1s ease-in, box-shadow 0.1s ease-in;
+}
+
+.card:hover {
+    top: -0.125em;
+    box-shadow: 0 0.25em 0.5em rgba(0, 0, 0, 0.15);
+}
+
+.cardphoto {
+    overflow: hidden;
+}
+
+.cardarticle {
+    padding: 1.5em;
+    flex-grow: 1;
+    margin: 0;
+}
+
+
+/* Card typography */
+
+.cardarticle h3.cardh3 {
+    font-size: 1.6em;
+    margin: 0em 0em 0.4em;
+    color: #633322;;
+}
+
+.card p {
+    font-size: 1em;
+    line-height: 1.5em;
+    color: #633322;
+    margin: 0;
+}
+
+
+/* Card footers */
+
+.card footer {
+    position: static;
+    height: auto;
+    background-color: transparent;
+    padding: 0em 1.5em 1.5em;
+    text-align: center;
+    margin: 0;
+}
+
+.cardfooter a {
+    display: block;
+    background-color: #023a3a;
+    color: #633322;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 0.7em;
+    border-radius: 0.4em;
+}
+
+.cardfooter a:hover {
+    background-color: #ffffff;
+}
 
 @media screen and (min-width: 60em) {
 
