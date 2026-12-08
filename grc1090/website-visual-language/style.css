@@ -89,14 +89,6 @@ video {
 
 /*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
 
-.brand-title {
-    font-family: "cooper-black-std", serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
-
-
 div.home-container {
     background: url(home-background.jpg) center no-repeat;
     background-size: cover;
@@ -104,22 +96,22 @@ div.home-container {
     min-height: 100vh;
 }
 
-
-div.contact-container {
-
-    position: relative;
-    min-height: 100vh;
-    
-    background-color: #e8e3d5;
-    margin: 0 auto;
-}
-
 div.container {
     position: relative;
     min-height: 100vh;
+    background-color: #e8e3d5;
 }
 
-/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+header,
+main,
+footer {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	margin: 0 auto;
+	padding-left: 2em;
+	padding-right: 2em;
+}
 
 /*>>> description of menu items. */
 
@@ -128,48 +120,53 @@ main {
     font-family: "cooper-black-std", serif;
     font-weight: 400;
     font-style: normal;
+    background-color: transparent;
 }
 
-/*>>> description of . */
-main.menu {
+div.home-container main {
+	padding: 0em 0em 5em;
+}
 
+/*>>> replace image and color. */
+section.hero {
+	background-color: #382D32;
+	background-image: url("home-page-background.jpg");
+	background-position: left center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: 2em 2em 3em;
+	box-sizing: border-box;
+}
+/*>>> padding margin?.add color? */
+body {
+    font-family: "proxima-nova", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 
-    padding: 5em 2em;
-    font-family: sans-serif
+    background-color: #e8e3d5;
+
+    padding: 0 5em 0 5em;
+    margin: 0 auto;
 }
 
 img {
     width: 100%;
     /*Please leave this line.*/
     display: block;
-    position: relative;
-
 }
 
 header {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
     background-color: #023a3a;
     padding: 1.5em 1em;
-    gap: 1em;
+    row-gap: 1em;
 }
-
-p.slogan {
-    font-size: 55px;
-    margin: 1em 0 2em 0;
-    color: #023a3a;
-
-    font-family: "cooper-black-std", serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 3em;
-    font-weight: normal;
-    line-height: 1.2em;
-}
-
+/*>>> color? */
 h1 {
-    width: 35vh;
+    width:100%;
+    max-width: 18em;
     background-color: #315725;
 
 
@@ -179,25 +176,27 @@ h2,
 h3,
 h4 {
     font-weight: 800;
+    font-family: "proxima-nova", sans-serif;
 }
-
+/*>>> line height and color */
 h2 {
     font-size: 2.5em;
+    font-weight: 800;
     margin: 0 0 0.7em 0;
     color: #023a3a;
-    font-size: 4.5em;
+
     line-height: 1em;
 }
 
-/*>>> Hours title. */
+/*>>> Hours title. margin 1*/
 h3 {
     font-size: 2em;
     font-family: proxima-nova, sans-serif;
     font-weight: bold;
-    margin-bottom: 0.2em;
+    margin-bottom: 1em;
     color: #023a3a;
     line-height: 1em;
-    margin: 0 0 0.7 0;
+    margin: 0.5em 0 1;
 
 }
 
@@ -206,23 +205,29 @@ h4 {
     margin: 0 0 0 0;
     font-family: "proxima-nova", sans-serif;
     font-weight: 800px;
-
-
 }
 
+nav ul {
+    text-align: left;
+}
 
 a {
     text-decoration: none;
 }
 
-nav ul {
-    text-align: right;
+ul li {
+    list-style: none;
+    margin-bottom: 1em;
 }
-
-
 
 figure {
     margin-bottom: 2em;
+}
+
+/*>>> description of . */
+main.menu {
+    padding: 5em 2em;
+    font-family: sans-serif
 }
 
 /*>>> description menu food items description. */
@@ -230,7 +235,7 @@ main.menu ul {
    margin: 0.5em 0;
 }
 
-/*>>> description menu food items and description... . */
+/*>>> description menu food items and description/font size?... . */
 main.menu ul li {
     margin: 0em 0em o.8em;
     display: grid;
@@ -244,7 +249,12 @@ main.menu ul li {
     font-style: normal;
 }
 
-/*>>> menu description... . */
+p {
+    margin: 0.5em 0 1.5em;
+    line-height: 1.5;
+}
+
+/*>>> menu description...margin . */
 p.description {
     grid-column: 1/span 2;
     grid-row: 2;
@@ -262,9 +272,85 @@ p.price {
     color: #023a3a;
     text-align: right;
     margin: 0;
+    white-space: nowrap;
     font-family: "proxima-nova", sans-serif;
     font-weight: 400;
     font-style: normal;
+}
+
+/*>>> background color for active nav item.margin space */
+nav ul li {
+    text-transform: uppercase;
+    color: #023a3a;
+    font-weight: 800;
+    font-size: 20px;
+    margin: 0em 0em 0em 0.5em;
+    text-align: right;
+    display: inline-block;
+
+}
+
+/*>>> unselected nav item. */
+nav ul li a {
+    color: rgb(247, 244, 244);
+    padding: 0.6em;
+    border-radius: 0.4em;
+    display: block;
+
+    font-size: 1.2em;
+    background-color: #023a3a;
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*>>> active nav item. */
+nav ul li a.active {
+    background-color: #ffffff;
+    border-color: rgb(163, 98, 48);
+    color: #633322;
+}
+
+nav ul li a:hover {
+    background-color: #ffffff;
+    color: #633322;
+}
+
+
+
+
+
+/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+
+
+.brand-title {
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+div.contact-container {
+
+    position: relative;
+    min-height: 100vh;
+    
+    background-color: #e8e3d5;
+    margin: 0 auto;
+}
+
+
+
+p.slogan {
+    font-size: 55px;
+    margin: 1em 0 2em 0;
+    color: #023a3a;
+
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3em;
+    font-weight: normal;
+    line-height: 1.2em;
 }
 
 /*>>> intro under menu title area */
@@ -275,43 +361,15 @@ p.intro {
     color: rgb(8, 8, 8);
     font-family: proxima-nova, sans-serif;
     font-size: 1.2em;
+   
     font-weight: 400;
     line-height: 1.5em;
     margin: 0 0 2em 0;
 }
 
-/*>>> background color for active nav item. */
-nav ul li {
-    text-transform: uppercase;
-    color: #023a3a;
-    font-weight: bold;
-    font-size: 20px;
-    margin-bottom: 0.25em;
-    text-align: right;
-    display: inline-block;
-
-}
-
-/*>>> unselected nav item. */
-nav ul li a {
-    color: rgb(247, 244, 244);
-    padding: 0.2em 0.5em 0.2em;
-
-    font-size: 1.2em;
-    background-color: #023a3a;
-    font-family: "cooper-black-std", serif;
-    font-weight: 400;
-    font-style: normal;
 
 
-}
 
-/*>>> active nav item. */
-nav ul li a.active {
-    background-color: #ffffff;
-    border-color: rgb(163, 98, 48);
-    color: #633322;
-}
 
 
 
@@ -412,18 +470,7 @@ footer p {
     margin: 0;
 }
 
-body {
-    background: #e8e3d5;
 
-    padding: 0 5em 0 5em;
-
-    margin: 0 auto;
-
-    font-family: "proxima-nova", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-
-}
 
 div.container {
     max-width: 60em;
@@ -434,11 +481,7 @@ div.container {
 }
 
 
-p {
-    margin-top: 1.5em;
-    margin-bottom: 1em;
-    line-height: 1.5;
-}
+
 
 
 @media screen and (min-width: 60em) {
@@ -450,31 +493,33 @@ p {
     }
 
     header {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
+		grid-template-columns: 23em 1fr;
+	}
 
-    main.menu ul {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        column-gap: 6em;
-    }
+	h1 {
+		max-width: 23em;
+	}
 
-    nav ul {
-        text-align: right;
-    }
+	main.menu ul {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		column-gap: 6em;
+	}
 
-    section.hero {
-        background-position: center;
-        padding-top: 6em;
-        min-height: 38em;
-    }
+	nav ul {
+		text-align: right;
+	}
 
-    h2.slogan {
-        font-size: 4em;
-    }
-}
+	section.hero {
+		background-position: center;
+		padding-top: 6em;
+		min-height: 38em;
+	}
+
+	h2.slogan {
+		font-size: 4em;
+	}
+    
 /*reduced-motion accessibility */
 @media (prefers-reduced-motion: reduce) {
     html {
