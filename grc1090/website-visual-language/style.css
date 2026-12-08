@@ -344,6 +344,7 @@ p.slogan {
     font-size: 55px;
     margin: 1em 0 2em 0;
     color: #023a3a;
+	max-width: 10em;
 
     font-family: "cooper-black-std", serif;
     font-weight: 400;
