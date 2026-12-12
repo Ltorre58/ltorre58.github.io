@@ -1,0 +1,724 @@
+/*CSS DOCUMENT*/
+
+html,
+body,
+div,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+}
+
+/*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
+
+div.home-container {
+    background: url(home-background.jpg) center no-repeat;
+    background-size: cover;
+    position: relative;
+    min-height: 100vh;
+}
+
+div.container {
+    position: relative;
+    min-height: 100vh;
+    background-color: #e8e3d5;
+}
+
+header,
+main,
+footer {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding-left: 2em;
+    padding-right: 2em;
+}
+
+/*>>> description of menu items. */
+
+main {
+    padding: 1.2em 2em 4em;
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: transparent;
+}
+
+div.home-container main {
+    padding: 0em 0em 5em;
+}
+
+/*>>> replace image and color. */
+section.hero {
+    background-color: #382D32;
+    background-image: url("home-page-background.jpg");
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2em 2em 3em;
+    box-sizing: border-box;
+}
+
+/*>>> padding margin?.add color? */
+body {
+    font-family: "proxima-nova", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+    background-color: #e8e3d5;
+
+    padding: 0 5em 0 5em;
+    margin: 0 auto;
+}
+
+img {
+    width: 100%;
+    /*Please leave this line.*/
+    display: block;
+}
+
+/*subtract display:grid.justify.flex wrap for mobile?*/
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    grid-template-columns: 1fr;
+    align-items: center;
+    background-color: #023a3a;
+    padding: 1.5em 1em;
+    row-gap: 1em;
+}
+
+/*>>> tells browser to focus logo as inline element */
+h1 a {
+    display: inline-flex
+}
+
+/*>>> color? */
+h1 {
+    width: 100%;
+    max-width: 18em;
+    background-color: #023a3a;
+
+
+}
+
+h2,
+h3,
+h4 {
+    font-weight: 800;
+    font-family: "proxima-nova", sans-serif;
+}
+
+/*>>> line height and color */
+h2 {
+    font-size: 2.5em;
+    font-weight: 800;
+    margin: 0 0 0.7em 0;
+    color: #023a3a;
+
+    line-height: 1em;
+}
+
+/*>>> Hours title. margin 1*/
+h3 {
+    font-size: 2em;
+    font-family: proxima-nova, sans-serif;
+    font-weight: bold;
+    margin-bottom: 1em;
+    color: #023a3a;
+    line-height: 1em;
+    margin: 0.5em 0 1;
+
+}
+
+/*>>> title cafe de olla menu. */
+h4 {
+    margin: 0 0 0 0;
+    font-family: "proxima-nova", sans-serif;
+    font-weight: 800px;
+}
+
+nav ul {
+    text-align: left;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:focus {
+
+    outline: none;
+    outline: #633322 dotted 1px;
+
+}
+
+ul li {
+    list-style: none;
+    margin-bottom: 1em;
+}
+
+figure {
+    margin-bottom: 2em;
+}
+
+/*>>> description of . */
+main.menu {
+    padding: 5em 2em;
+    font-family: sans-serif
+}
+
+/*>>> description menu food items description. */
+main.menu ul {
+    margin: 0.5em 0;
+}
+
+/*>>> description menu food items and description/font size?... . */
+main.menu ul li {
+    margin: 0em 0em o.8em;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    column-gap: 1em;
+    align-content: start;
+    font-size: 1.2em;
+    font-family: "proxima-nova", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p {
+    margin: 0.5em 0 1.5em;
+    line-height: 1.5;
+}
+
+/*>>> menu description...margin . */
+p.description {
+    grid-column: 1/span 2;
+    grid-row: 2;
+    margin: 0;
+    font-family: "proxima-nova", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+/*>>> price */
+p.price {
+    grid-row: 1/2;
+    grid-column: 2/3;
+    color: #023a3a;
+    text-align: right;
+    margin: 0;
+    white-space: nowrap;
+    font-family: "proxima-nova", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*>>> background color for active nav item.margin space */
+nav ul li {
+    text-transform: uppercase;
+    color: #023a3a;
+    font-weight: 800;
+    font-size: 20px;
+    margin: 0em 0em 0em 0.5em;
+    text-align: right;
+    display: inline-block;
+    padding: 10px;
+
+}
+
+/*>>> unselected nav item. */
+nav ul li a {
+    color: rgb(247, 244, 244);
+    border-radius: 0.4em;
+    display: block;
+
+    font-size: 1.2em;
+    background-color: #023a3a;
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+    display: inline-block;
+    padding: 10px;
+}
+
+/*>>> active nav item. */
+nav ul li a.active {
+    background-color: #ffffff;
+    border-color: rgb(163, 98, 48);
+    color: #633322;
+    display: inline-block;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    background-color: #ffffff;
+    color: #633322;
+    display: inline-block;
+    padding: 10px;
+}
+
+/* section bonus: Smooth color/underline/background shift on nav links */
+nav a {
+    color: #633322;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #633322;
+    color: #ffffff;
+}
+
+
+
+
+
+/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+
+
+.brand-title {
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+div.contact-container {
+
+    position: relative;
+    min-height: 100vh;
+
+    background-color: #e8e3d5;
+    margin: 0 auto;
+}
+
+
+/*>>> icheck max width*/
+p.slogan {
+    font-size: 55px;
+    margin: 1em 0 2em 0;
+    color: #023a3a;
+    max-width: 10em;
+
+    font-family: "cooper-black-std", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3em;
+    font-weight: normal;
+    line-height: 1.2em;
+}
+
+/*>>> intro under menu title area/margin*/
+p.intro {
+
+    list-style: none;
+    list-style-type: none;
+    color: rgb(8, 8, 8);
+    font-family: proxima-nova, sans-serif;
+    font-size: 1.2em;
+
+    font-weight: 400;
+    line-height: 1.5em;
+    margin: 0 0 2em 0;
+
+
+}
+
+/*article areas to try*/
+a.menu-button {
+    display: inline-block;
+    background-color: #023a3a;
+    color: #633222;
+    font-size: 1.2em;
+    font-weight: 600;
+    padding: 0.8em 1.2em;
+    border-radius: 0.4em;
+}
+
+a.menu-button:hover {
+    background-color: #E8e3d5;
+}
+
+a.menu-button:focus-visible {
+    outline-color: #ffffff;
+}
+
+article {
+    max-width: 46em;
+    margin: 0em auto;
+    text-align: left;
+}
+
+article h2 {
+    margin: 0em 0em 0.3em;
+}
+
+article h3 {
+    margin: 1.2em 0em 0.3em;
+}
+
+article p {
+    margin: 0em 0em 1.5em;
+    line-height: 1.5em;
+}
+
+article address {
+    margin: 0em 0em 1em;
+    line-height: 1.5em;
+}
+
+
+
+
+
+
+
+/*>>> footer area. color*/
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 3rem;
+    box-sizing: border-box;
+    padding: 1em 1em;
+    background: #023a3a;
+    color: #fdfdfd;
+
+}
+
+/*>>> description of loaction page contact area. */
+address {
+
+    color: rgb(8, 8, 8);
+    font-family: proxima-nova, sans-serif;
+    font-size: 1.2em;
+    font-weight: 400;
+    line-height: 1.5em;
+    margin: 0 0 0.25em 0;
+}
+
+div.home-container address {
+    color: #ffffff;
+    line-height: 1.5em;
+    margin: 3em 0em 0em;
+}
+
+/*>>> index intro. */
+div.address address {
+    list-style: none;
+    list-style-type: none;
+    color: rgb(8, 8, 8);
+    font-family: proxima-nova, sans-serif;
+    font-size: 1.2em;
+    font-weight: 400;
+    line-height: 1.5em;
+    margin: 1.5em 0 0.25em 0;
+
+    padding-bottom: 2em;
+
+}
+
+
+
+
+article.contact-info {
+
+    max-width: 35em;
+    margin: 2em auto;
+}
+
+/*>>> description of location page. */
+article.contact-info li {
+    list-style: none;
+    list-style-type: none;
+    color: rgb(8, 8, 8);
+    font-family: proxima-nova, sans-serif;
+    font-size: 1.2em;
+    font-weight: 400;
+    line-height: 1.5em;
+    margin: 0 0 0.25em 0;
+}
+
+/*>>> Contact title. */
+article.contact-info h2 {
+    font-size: 2em;
+    line-height: 1;
+    margin: 0 0 -0.2em 0;
+    font-family: proxima-nova, sans-serif;
+}
+
+/*>>> about paragraph. coffee placement */
+article.content-container {
+    max-width: 35em;
+    list-style: none;
+    list-style-type: none;
+    color: rgb(8, 8, 8);
+    font-family: proxima-nova, sans-serif;
+    font-size: 1.2em;
+    font-weight: 400;
+    line-height: 1.5em;
+    margin: 2em 3em 3em 6em;
+
+}
+
+/*>>>  coffee placement */
+article.content-container p {
+
+    margin: 1em;
+    padding-bottom: 1em;
+}
+
+main.content-container p:last-child {
+    margin-bottom: 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+
+div.container {
+    max-width: 60em;
+    margin: 0 auto;
+    background-color: rgb(247, 244, 244);
+    min-height: 100vh;
+    position: relative;
+}
+
+
+
+/* Code for cards */
+
+.cardphoto img {
+    display: block;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    margin-bottom: 2em;
+}
+
+.card {
+    background-color: #ffffff;
+    font-family: "proxima-nova", sans-serif;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 16em;
+    min-width: 0;
+    max-width: 22em;
+    border-radius: 0.5em;
+    border: 0.0625em solid #633222;
+    box-shadow: 0 0.2em 0.5em rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    position: relative;
+    top: 0;
+    transition: top 0.1s ease-in, box-shadow 0.1s ease-in;
+}
+
+.card:hover {
+    top: -0.125em;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Bonus: subtle lift effect on .card elements */
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+.cardphoto {
+    overflow: hidden;
+}
+
+.cardarticle {
+    padding: 1.5em;
+    flex-grow: 1;
+    margin: 0;
+}
+
+
+/* Card typography */
+
+.cardarticle h3.cardh3 {
+    font-size: 1.6em;
+    margin: 0em 0em 0.4em;
+    color: #633322;
+    ;
+}
+
+.card p {
+    font-size: 1em;
+    line-height: 1.5em;
+    color: rgb(8, 8, 8);
+    margin: 0;
+}
+
+
+/* Card footers */
+
+.card footer {
+    position: static;
+    height: auto;
+    background-color: transparent;
+    padding: 0em 1.5em 1.5em;
+    text-align: center;
+    margin: 0;
+    display: block;
+    font-family: "cooper-black-std", serif;
+
+    color: #023a3a;
+}
+
+.cardfooter a {
+    display: block;
+    font-family: "cooper-black-std", serif;
+    background-color: #023a3a;
+    color: #633322;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 0.7em;
+    border-radius: 0.4em;
+}
+
+.cardfooter a:hover {
+    background-color: #e8e3d5;
+}
+
+@media screen and (min-width: 60em) {
+
+    div.container,
+    div.container {
+        max-width: 100em;
+        margin: 0em 4em;
+    }
+
+    header {
+        grid-template-columns: 23em 1fr;
+    }
+
+    h1 {
+        max-width: 23em;
+    }
+
+    main.menu ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 6em;
+    }
+
+    nav ul {
+        text-align: right;
+    }
+
+    section.hero {
+        background-position: center;
+        padding-top: 6em;
+        min-height: 38em;
+    }
+
+    h2.slogan {
+        font-size: 4em;
+    }
+
+    /*reduced-motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        * {
+            transition: none;
+        }
+    }
