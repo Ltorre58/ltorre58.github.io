@@ -717,6 +717,31 @@ div.container {
     h2.slogan {
         font-size: 4em;
     }
+/*rreduce size of slogan on mobile */
+   .slogan {
+    font-size: 1.4rem;    
+    line-height: 1.25;     
+    margin-bottom: 12px;   /* Reduces space below the slogan */
+  }
+
+  /* Centers the container block itself and its text */
+  .content-container {
+    width: 90%;               /* Gives equal breathing room on left and right */
+    margin: 0 auto;           /* Centers the container horizontally */
+    text-align: center;       /* Centers the paragraph text */
+    padding: 0 10px;
+  }
+
+  /* Centers the image inside .content-container */
+  .content-container img {
+    display: block;           /* Images are inline by default; block allows margin auto */
+    margin: 16px auto;        /* Centers the image horizontally */
+    max-width: 100%;          /* Prevents image from overflowing screen width */
+    height: auto;
+  }
+
+ 
+
 
     /*reduced-motion accessibility */
     @media (prefers-reduced-motion: reduce) {
