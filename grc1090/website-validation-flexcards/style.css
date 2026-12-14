@@ -675,6 +675,14 @@ div.container {
 .cardfooter a:hover {
     background-color: #976621d3;
 }
+
+main.menu img {
+  display: block;
+  margin-bottom: 16px; 
+}
+
+
+
 /* Mobile View Adjustments  */
 @media screen and (max-width: 768px) {
   .slogan {
@@ -740,6 +748,11 @@ div.container {
     height: auto;
   }
 
+   main.menu img {
+    margin: 0 auto 16px auto; /* Centers horizontally + keeps 16px space below */
+    max-width: 100%;
+    height: auto;
+  }
  
 
 
