@@ -678,7 +678,7 @@ div.container {
 
 main.menu img {
   display: block;
-  margin-bottom: 16px; 
+  padding-bottom: 24px; /* space below images in menu*?
 }
 
 
