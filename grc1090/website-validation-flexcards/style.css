@@ -105,12 +105,12 @@ div.container {
 header,
 main,
 footer {
-	display: block;
-	width: 100%;
-	box-sizing: border-box;
-	margin: 0 auto;
-	padding-left: 2em;
-	padding-right: 2em;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding-left: 2em;
+    padding-right: 2em;
 }
 
 /*>>> description of menu items. */
@@ -124,19 +124,20 @@ main {
 }
 
 div.home-container main {
-	padding: 0em 0em 5em;
+    padding: 0em 0em 5em;
 }
 
 /*>>> replace image and color. */
 section.hero {
-	background-color: #382D32;
-	background-image: url("home-page-background.jpg");
-	background-position: left center;
-	background-repeat: no-repeat;
-	background-size: cover;
-	padding: 2em 2em 3em;
-	box-sizing: border-box;
+    background-color: #382D32;
+    background-image: url("home-page-background.jpg");
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2em 2em 3em;
+    box-sizing: border-box;
 }
+
 /*>>> padding margin?.add color? */
 body {
     font-family: "proxima-nova", sans-serif;
@@ -155,21 +156,26 @@ img {
     display: block;
 }
 
+/*subtract display:grid.justify.flex wrap for mobile?*/
 header {
-    display: grid;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     grid-template-columns: 1fr;
     align-items: center;
     background-color: #023a3a;
     padding: 1.5em 1em;
     row-gap: 1em;
 }
+
 /*>>> tells browser to focus logo as inline element */
 h1 a {
-   display:inline-flex
+    display: inline-flex
 }
+
 /*>>> color? */
 h1 {
-    width:100%;
+    width: 100%;
     max-width: 18em;
     background-color: #023a3a;
 
@@ -182,6 +188,7 @@ h4 {
     font-weight: 800;
     font-family: "proxima-nova", sans-serif;
 }
+
 /*>>> line height and color */
 h2 {
     font-size: 2.5em;
@@ -221,8 +228,8 @@ a {
 
 a:focus {
 
-  outline: none;
-  outline: #633322 dotted 1px;
+    outline: none;
+    outline: #633322 dotted 1px;
 
 }
 
@@ -243,7 +250,7 @@ main.menu {
 
 /*>>> description menu food items description. */
 main.menu ul {
-   margin: 0.5em 0;
+    margin: 0.5em 0;
 }
 
 /*>>> description menu food items and description/font size?... . */
@@ -313,7 +320,7 @@ nav ul li a {
     font-family: "cooper-black-std", serif;
     font-weight: 400;
     font-style: normal;
-     display:inline-block;
+    display: inline-block;
     padding: 10px;
 }
 
@@ -322,15 +329,30 @@ nav ul li a.active {
     background-color: #ffffff;
     border-color: rgb(163, 98, 48);
     color: #633322;
-     display:inline-block;
+    display: inline-block;
     padding: 10px;
 }
 
 nav ul li a:hover {
     background-color: #ffffff;
     color: #633322;
-    display:inline-block;
+    display: inline-block;
     padding: 10px;
+}
+
+/* section bonus: Smooth color/underline/background shift on nav links */
+nav a {
+    color: #633322;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #633322;
+    color: #ffffff;
 }
 
 
@@ -350,7 +372,7 @@ div.contact-container {
 
     position: relative;
     min-height: 100vh;
-    
+
     background-color: #e8e3d5;
     margin: 0 auto;
 }
@@ -379,54 +401,55 @@ p.intro {
     color: rgb(8, 8, 8);
     font-family: proxima-nova, sans-serif;
     font-size: 1.2em;
-   
+
     font-weight: 400;
     line-height: 1.5em;
     margin: 0 0 2em 0;
 
 
 }
+
 /*article areas to try*/
 a.menu-button {
-	display: inline-block;
-	background-color: #023a3a;
-	color: #633222;
-	font-size: 1.2em;
-	font-weight: 600;
-	padding: 0.8em 1.2em;
-	border-radius: 0.4em;
+    display: inline-block;
+    background-color: #023a3a;
+    color: #633222;
+    font-size: 1.2em;
+    font-weight: 600;
+    padding: 0.8em 1.2em;
+    border-radius: 0.4em;
 }
 
 a.menu-button:hover {
-	background-color: #E8e3d5;
+    background-color: #E8e3d5;
 }
 
 a.menu-button:focus-visible {
-	outline-color: #ffffff;
+    outline-color: #ffffff;
 }
 
 article {
-	max-width: 46em;
-	margin: 0em auto;
-	text-align: left;
+    max-width: 46em;
+    margin: 0em auto;
+    text-align: left;
 }
 
 article h2 {
-	margin: 0em 0em 0.3em;
+    margin: 0em 0em 0.3em;
 }
 
 article h3 {
-	margin: 1.2em 0em 0.3em;
+    margin: 1.2em 0em 0.3em;
 }
 
 article p {
-	margin: 0em 0em 1.5em;
-	line-height: 1.5em;
+    margin: 0em 0em 1.5em;
+    line-height: 1.5em;
 }
 
 article address {
-	margin: 0em 0em 1em;
-	line-height: 1.5em;
+    margin: 0em 0em 1em;
+    line-height: 1.5em;
 }
 
 
@@ -450,7 +473,7 @@ footer {
 
 /*>>> description of loaction page contact area. */
 address {
-   
+
     color: rgb(8, 8, 8);
     font-family: proxima-nova, sans-serif;
     font-size: 1.2em;
@@ -460,10 +483,11 @@ address {
 }
 
 div.home-container address {
-	color: #ffffff;
-	line-height: 1.5em;
-	margin: 3em 0em 0em;
+    color: #ffffff;
+    line-height: 1.5em;
+    margin: 3em 0em 0em;
 }
+
 /*>>> index intro. */
 div.address address {
     list-style: none;
@@ -585,8 +609,14 @@ div.container {
 
 .card:hover {
     top: -0.125em;
-    box-shadow: 0 0.25em 0.5em rgba(0, 0, 0, 0.15);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
+
+/* Bonus: subtle lift effect on .card elements */
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
 
 .cardphoto {
     overflow: hidden;
@@ -604,7 +634,8 @@ div.container {
 .cardarticle h3.cardh3 {
     font-size: 1.6em;
     margin: 0em 0em 0.4em;
-    color: #633322;;
+    color: #633322;
+    ;
 }
 
 .card p {
@@ -624,9 +655,9 @@ div.container {
     padding: 0em 1.5em 1.5em;
     text-align: center;
     margin: 0;
-     display: block;
+    display: block;
     font-family: "cooper-black-std", serif;
-    
+
     color: #023a3a;
 }
 
@@ -634,18 +665,24 @@ div.container {
     display: block;
     font-family: "cooper-black-std", serif;
     background-color: #023a3a;
-    color: #633322;
+    color: #ffffff;
     font-size: 1.1em;
-    font-weight: 600;
+    font-weight: 200;
     padding: 0.7em;
     border-radius: 0.4em;
 }
 
 .cardfooter a:hover {
-    background-color: #e8e3d5;
+    background-color: #976621d3;
 }
-
-@media screen and (min-width: 60em) {
+/* Mobile View Adjustments  */
+@media screen and (max-width: 768px) {
+  .slogan {
+    font-size: 1.5em;
+    line-height: 1.2em;
+    margin-bottom: 1em;
+  }
+}
 
     div.container,
     div.container {
@@ -654,39 +691,40 @@ div.container {
     }
 
     header {
-		grid-template-columns: 23em 1fr;
-	}
-
-	h1 {
-		max-width: 23em;
-	}
-
-	main.menu ul {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-		column-gap: 6em;
-	}
-
-	nav ul {
-		text-align: right;
-	}
-
-	section.hero {
-		background-position: center;
-		padding-top: 6em;
-		min-height: 38em;
-	}
-
-	h2.slogan {
-		font-size: 4em;
-	}
-    
-/*reduced-motion accessibility */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
+        grid-template-columns: 23em 1fr;
     }
-    * {
-        transition: none;
+
+    h1 {
+        max-width: 23em;
     }
-}
+
+    main.menu ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 6em;
+    }
+
+    nav ul {
+        text-align: right;
+    }
+
+    section.hero {
+        background-position: center;
+        padding-top: 6em;
+        min-height: 38em;
+    }
+
+    h2.slogan {
+        font-size: 4em;
+    }
+
+    /*reduced-motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        * {
+            transition: none;
+        }
+    }
