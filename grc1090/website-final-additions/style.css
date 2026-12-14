@@ -251,6 +251,7 @@ main.menu {
 /*>>> description menu food items description. */
 main.menu ul {
     margin: 0.5em 0;
+    
 }
 
 /*>>> description menu food items and description/font size?... . */
@@ -378,13 +379,14 @@ div.contact-container {
 }
 
 
-/*>>> icheck max width*/
+/* max width*/
 p.slogan {
     font-size: 55px;
-    margin: 1em 0 2em 0;
+    margin: 1em 0 1.5em 0;
     color: #023a3a;
-    max-width: 10em;
-
+    max-width: 100%;
+    letter-spacing: 0.03em;
+    text-align: center;
     font-family: "cooper-black-std", serif;
     font-weight: 400;
     font-style: normal;
@@ -393,7 +395,7 @@ p.slogan {
     line-height: 1.2em;
 }
 
-/*>>> intro under menu title area/margin*/
+/* intro under menu title area/margin*/
 p.intro {
 
     list-style: none;
@@ -515,20 +517,28 @@ article.contact-info {
 /*>>> description of location page. */
 article.contact-info li {
     list-style: none;
-    list-style-type: none;
     color: rgb(8, 8, 8);
     font-family: proxima-nova, sans-serif;
     font-size: 1.2em;
     font-weight: 400;
     line-height: 1.5em;
-    margin: 0 0 0.25em 0;
+    margin: 0 0 0em 0;
+}
+
+div.contact-container h2 {
+    margin: 0 0 0.75em 0;
+}
+
+div.contact-container p {
+    margin: 0 0 0.4em 0;
+    line-height: 1.4;
 }
 
 /*>>> Contact title. */
 article.contact-info h2 {
     font-size: 2em;
-    line-height: 1;
-    margin: 0 0 -0.2em 0;
+    line-height: 1.2em;
+    margin: 0 0 0.75em 0;
     font-family: proxima-nova, sans-serif;
 }
 
@@ -542,15 +552,16 @@ article.content-container {
     font-size: 1.2em;
     font-weight: 400;
     line-height: 1.5em;
-    margin: 2em 3em 3em 6em;
+    margin: 2em auto 3em auto;
+    text-align: center;
 
 }
 
 /*>>>  coffee placement */
 article.content-container p {
 
-    margin: 1em;
-    padding-bottom: 1em;
+    margin: 0 auto 1.5em auto;
+    padding-bottom: 0;
 }
 
 main.content-container p:last-child {
@@ -612,7 +623,7 @@ div.container {
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
 
-/* Bonus: subtle lift effect on .card elements */
+/* subtle lift effect on .card elements */
 .card {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -665,60 +676,113 @@ div.container {
     display: block;
     font-family: "cooper-black-std", serif;
     background-color: #023a3a;
-    color: #633322;
+    color: #ffffff;
     font-size: 1.1em;
-    font-weight: 600;
+    font-weight: 200;
     padding: 0.7em;
     border-radius: 0.4em;
 }
 
 .cardfooter a:hover {
-    background-color: #e8e3d5;
+    background-color: #976621d3;
 }
 
-@media screen and (min-width: 60em) {
+/* Space below images in menu */
+main.menu img {
+  display: block;
+  margin-bottom: 44px;
+}
 
-    div.container,
-    div.container {
-        max-width: 100em;
-        margin: 0em 4em;
-    }
+/* Desktop View (screens wider than 768px) */
+@media screen and (min-width: 769px) {
+  div.container {
+    max-width: 100em;
+    margin: 0em 4em;
+  }
 
-    header {
-        grid-template-columns: 23em 1fr;
-    }
+  header {
+    grid-template-columns: 23em 1fr;
+  }
 
-    h1 {
-        max-width: 23em;
-    }
+  h1 {
+    max-width: 23em;
+  }
 
-    main.menu ul {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        column-gap: 6em;
-    }
+  /* 2 columns on desktop */
+  main.menu ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6em;
+  }
 
-    nav ul {
-        text-align: right;
-    }
+  nav ul {
+    text-align: right;
+  }
 
-    section.hero {
-        background-position: center;
-        padding-top: 6em;
-        min-height: 38em;
-    }
+  section.hero {
+    background-position: center;
+    padding-top: 6em;
+    min-height: 38em;
+  }
+}
 
-    h2.slogan {
-        font-size: 4em;
-    }
+/* Mobile View Adjustments */
+@media screen and (max-width: 768px) {
+  /* Removes huge 5em side padding on phones */
+  body {
+    padding: 0;
+  }
 
-    /*reduced-motion accessibility */
-    @media (prefers-reduced-motion: reduce) {
-        html {
-            scroll-behavior: auto;
-        }
+  /* 1 column stacked on mobile */
+  main.menu ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2em;
+  }
 
-        * {
-            transition: none;
-        }
-    }
+  main.menu img {
+    margin: 0 auto 24px auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Reduces slogan size on mobile */
+  p.slogan,
+  .slogan {
+    font-size: 1.6rem;
+    line-height: 1.25;
+    max-width: 100%;
+    letter-spacing: normal;
+    margin: 0.5em 0 1em 0;
+  }
+
+  /* Centers the about/content container and image on mobile */
+  article.content-container {
+    width: 90%;
+    margin: 1.5em auto;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  article.content-container img {
+    display: block;
+    margin: 16px auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+
+/* Reduced-motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none;
+  }
+}
