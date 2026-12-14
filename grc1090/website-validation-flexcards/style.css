@@ -251,6 +251,7 @@ main.menu {
 /*>>> description menu food items description. */
 main.menu ul {
     margin: 0.5em 0;
+    
 }
 
 /*>>> description menu food items and description/font size?... . */
@@ -676,93 +677,100 @@ div.container {
     background-color: #976621d3;
 }
 
+/* Space below images in menu */
 main.menu img {
   display: block;
-  padding-bottom: 24px; /* space below images in menu*?
+  margin-bottom: 44px;
 }
 
+/* Desktop View (screens wider than 768px) */
+@media screen and (min-width: 769px) {
+  div.container {
+    max-width: 100em;
+    margin: 0em 4em;
+  }
 
+  header {
+    grid-template-columns: 23em 1fr;
+  }
 
-/* Mobile View Adjustments  */
+  h1 {
+    max-width: 23em;
+  }
+
+  /* 2 columns on desktop */
+  main.menu ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6em;
+  }
+
+  nav ul {
+    text-align: right;
+  }
+
+  section.hero {
+    background-position: center;
+    padding-top: 6em;
+    min-height: 38em;
+  }
+}
+
+/* Mobile View Adjustments */
 @media screen and (max-width: 768px) {
-  .slogan {
-    font-size: 1.5em;
-    line-height: 1.2em;
-    margin-bottom: 1em;
-  }
-}
-
-    div.container,
-    div.container {
-        max-width: 100em;
-        margin: 0em 4em;
-    }
-
-    header {
-        grid-template-columns: 23em 1fr;
-    }
-
-    h1 {
-        max-width: 23em;
-    }
-
-    main.menu ul {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        column-gap: 6em;
-    }
-
-    nav ul {
-        text-align: right;
-    }
-
-    section.hero {
-        background-position: center;
-        padding-top: 6em;
-        min-height: 38em;
-    }
-
-    h2.slogan {
-        font-size: 4em;
-    }
-/*rreduce size of slogan on mobile */
-   .slogan {
-    font-size: 1.4rem;    
-    line-height: 1.25;     
-    margin-bottom: 12px;   /* Reduces space below the slogan */
+  /* Removes huge 5em side padding on phones */
+  body {
+    padding: 0;
   }
 
-  /* Centers the container block itself and its text */
-  .content-container {
-    width: 90%;               /* Gives equal breathing room on left and right */
-    margin: 0 auto;           /* Centers the container horizontally */
-    text-align: center;       /* Centers the paragraph text */
-    padding: 0 10px;
+  /* 1 column stacked on mobile */
+  main.menu ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2em;
   }
 
-  /* Centers the image inside .content-container */
-  .content-container img {
-    display: block;           /* Images are inline by default; block allows margin auto */
-    margin: 16px auto;        /* Centers the image horizontally */
-    max-width: 100%;          /* Prevents image from overflowing screen width */
-    height: auto;
-  }
-
-   main.menu img {
-    margin: 0 auto 16px auto; /* Centers horizontally + keeps 16px space below */
+  main.menu img {
+    margin: 0 auto 24px auto;
     max-width: 100%;
     height: auto;
   }
- 
 
+  /* Reduces slogan size on mobile */
+  p.slogan,
+  .slogan {
+    font-size: 1.6rem;
+    line-height: 1.25;
+    margin: 0.5em 0 1em 0;
+  }
 
-    /*reduced-motion accessibility */
-    @media (prefers-reduced-motion: reduce) {
-        html {
-            scroll-behavior: auto;
-        }
+  /* Centers the about/content container and image on mobile */
+  article.content-container {
+    width: 90%;
+    margin: 1.5em auto;
+    text-align: center;
+    padding: 0 10px;
+  }
 
-        * {
-            transition: none;
-        }
-    }
+  article.content-container img {
+    display: block;
+    margin: 16px auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+
+/* Reduced-motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none;
+  }
+}
