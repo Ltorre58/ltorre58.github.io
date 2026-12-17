@@ -89,6 +89,21 @@ video {
 
 /*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
 
+
+/* default browser spacing on the left/right edges */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e8e3d5; /* cream background color */
+}
+
+/* Full-width green bar on top only */
+.site-header {
+  width: 100%;
+  background-color: #e8e3d5; /* dark green color */
+}
+
+
 div.home-container {
     background: url(home-background.jpg) center no-repeat;
     background-size: cover;
@@ -379,7 +394,7 @@ div.contact-container {
 }
 
 
-/* max width*/
+/*>>> icheck max width*/
 p.slogan {
     font-size: 55px;
     margin: 1em 0 1.5em 0;
@@ -395,7 +410,7 @@ p.slogan {
     line-height: 1.2em;
 }
 
-/* intro under menu title area/margin*/
+/*>>> intro under menu title area/margin*/
 p.intro {
 
     list-style: none;
@@ -623,7 +638,7 @@ div.container {
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
 
-/* subtle lift effect on .card elements */
+/* Bonus: subtle lift effect on .card elements */
 .card {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
